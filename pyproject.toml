@@ -1,0 +1,30 @@
+[build-system]
+requires = ["flit_core>=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "google-adk-spanner"
+description = "Spanner support for Agent Development Kit"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Koichi Shiraishi", email = "zchee.io@gmail.com" },
+]
+dynamic = ["version"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+homepage = "https://github.com/adk-ecosystem/adk-python-spanner"
+repository = "https://github.com/adk-ecosystem/adk-python-spanner"
+changelog = "https://github.com/adk-ecosystem/adk-python-spanner/blob/main/CHANGELOG.md"
+
+[tool.flit.sdist]
+include = ['src/**/*', 'README.md', 'pyproject.toml', 'LICENSE']
+
+[tool.flit.module]
+name = "google.adk"
+include = ["py.typed"]
+
+[tool.uv]
+preview = true
