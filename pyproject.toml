@@ -12,7 +12,11 @@ authors = [
 ]
 dynamic = ["version"]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "google-adk>=1.23.0",
+    "google-cloud-spanner>=3.62.0",
+    "aiospanner",
+]
 
 [project.urls]
 homepage = "https://github.com/adk-ecosystem/adk-python-spanner"
@@ -28,3 +32,9 @@ include = ["py.typed"]
 
 [tool.uv]
 preview = true
+
+[tool.uv.sources]
+aiospanner = { workspace = true }
+
+[tool.uv.workspace]
+members = ["src/aiospanner"]
